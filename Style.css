@@ -1,0 +1,23 @@
+/* ... garde tout le CSS précédent ... */
+
+.error {
+  color: #FF0050;
+  font-size: 13px;
+  font-weight: 600;
+  min-height: 18px;
+  margin-bottom: 10px;
+  opacity: 0;
+  transition: opacity .2s;
+}
+.error.show { opacity: 1; }
+
+/* Animation shake sur erreur */
+@keyframes shake {
+  0%,100% { transform: translateX(0); }
+  25% { transform: translateX(-6px); }
+  75% { transform: translateX(6px); }
+}
+.shake { animation: shake .35s; }
+
+/* Inputs OTP en erreur */
+.otp.error-border { border-color: #FF0050 !important; }
